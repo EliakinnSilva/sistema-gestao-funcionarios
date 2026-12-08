@@ -28,17 +28,17 @@ def mostrar_todos_funcionarios():
         root_resultados.title("Todos os Funcionários")
 
         # Criar uma tabela para mostrar os resultados
-        table = ttk.Treeview(root_resultados, columns=("MATRÍCULA", "Nome", "Função", "Horário", "Presença ou Falta", "Status"))
-        table.heading("#0", text="ID")
+        table = ttk.Treeview(root_resultados, columns=("MATRÍCULA", "Nome", "Função", "Horário Início", "Horário Fim", "Data Admissão"))
+        table.heading("#0", text="")
         table.heading("MATRÍCULA", text="MATRÍCULA")
         table.heading("Nome", text="Nome")
         table.heading("Função", text="Função")
-        table.heading("Horário", text="Horário")
-        table.heading("Presença ou Falta", text="Presença ou Falta")
-        table.heading("Status", text="Status")
+        table.heading("Horário Início", text="Horário Início")
+        table.heading("Horário Fim", text="Horário Fim")
+        table.heading("Data Admissão", text="Data Admissão")
 
         for funcionario in funcionarios:
-            table.insert("", tk.END, text=funcionario[0], values=(funcionario[1], funcionario[2], funcionario[3], funcionario[4], funcionario[5]))
+            table.insert("", tk.END, text="", values=(funcionario[0], funcionario[1], funcionario[2], funcionario[3], funcionario[4], funcionario[5]))
 
         table.pack(padx=20, pady=20)
 

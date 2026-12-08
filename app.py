@@ -4,7 +4,8 @@ import cadastro_funcionarios
 import consulta_funcionarios
 import consulta_todos_funcionarios
 import atualizar_funcionarios
-import deletar_funcionarios 
+import deletar_funcionarios
+import dashboard
 
 # Função para abrir a janela de cadastro de funcionários
 def abrir_cadastro():
@@ -25,6 +26,10 @@ def abrir_atualizacao():
 # Função para abrir a janela de exclusão de funcionários
 def abrir_exclusao():
     deletar_funcionarios.criar_interface()
+
+# Função para abrir o gerador de dados de exemplo (dashboard)
+def abrir_dashboard():
+    dashboard.criar_interface()
 
 # Função principal para criar a interface do menu
 def criar_menu():
@@ -48,6 +53,9 @@ def criar_menu():
 
     button_exclusao = ttk.Button(frame_menu, text="Excluir Funcionário", command=abrir_exclusao)
     button_exclusao.grid(row=4, column=0, padx=10, pady=5)
+
+    button_dashboard = ttk.Button(frame_menu, text="Dashboard / Gerar dados de exemplo", command=abrir_dashboard)
+    button_dashboard.grid(row=5, column=0, padx=10, pady=5)
 
     root.mainloop()
 

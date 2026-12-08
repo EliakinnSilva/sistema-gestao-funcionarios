@@ -18,7 +18,7 @@ def criar_tabela_funcionarios():
     conn, cursor = conectar_bd()
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS funcionarios (
-            ID INTEGER PRIMARY KEY AUTOINCREMENT,
+            MATRICULA INTEGER PRIMARY KEY AUTOINCREMENT,
             Nome TEXT NOT NULL,
             Funcao TEXT NOT NULL,
             HorarioInicio TEXT NOT NULL,
